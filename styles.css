@@ -957,3 +957,8 @@ textarea.inp { resize: vertical; word-break: break-all; }
 
   .sh-head { break-after: avoid; page-break-after: avoid; }
 }
+
+.swatch {
+  display: block;
+  flex-shrink: 0;
+}
