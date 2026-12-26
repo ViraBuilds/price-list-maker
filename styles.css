@@ -195,8 +195,8 @@ body[data-mode="error"] #hash-error {
 
 /* ---------- Form fields ---------- */
 
-.field { margin-bottom: 12px; }
-.field:last-child { margin-bottom: 0; }
+.field { margin-bottom: 0 !important; }tom: 12px; }
+.field:last-child { margin-bottom: 0 !important; }tom: 0; }
 
 .field label,
 .label-text {
@@ -618,8 +618,8 @@ textarea.inp { resize: vertical; word-break: break-all; }
   flex: 1 0 auto;
 }
 
-.sh-group { margin-bottom: 30px; }
-.sh-group:last-child { margin-bottom: 0; }
+.sh-group { margin-bottom: 0 !important; }tom: 30px; }
+.sh-group:last-child { margin-bottom: 0 !important; }tom: 0; }
 
 .sh-cat {
   margin: 0 0 14px;
@@ -658,7 +658,7 @@ textarea.inp { resize: vertical; word-break: break-all; }
 .sh-items { list-style: none; margin: 0; padding: 0; }
 
 .sh-item { margin: 0 0 13px; }
-.sh-item:last-child { margin-bottom: 0; }
+.sh-item:last-child { margin-bottom: 0 !important; }tom: 0; }
 
 .sh-line {
   display: flex;
@@ -955,7 +955,7 @@ textarea.inp { resize: vertical; word-break: break-all; }
     page-break-inside: avoid;
   }
 
-  .sh-head { break-after: avoid; page-break-after: avoid; }
+  .sh-head { break-after: avoid; page-break-after: avoid; } .sheet > .sh-group:last-child { margin-bottom: 0 !important; }tom: 0 !important; }
 }
 
 .swatch {
